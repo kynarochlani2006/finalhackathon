@@ -1,0 +1,52 @@
+{
+  "videos": [
+    {
+      "id": "v1",
+      "title": "Newton’s Laws Explained in 30s",
+      "topic": "Physics",
+      "summary": "Newton’s three laws explain how forces produce motion, momentum, and reactions.",
+      "script": "Looped: In this quick dive, we recap Newton’s three laws. Objects stay in motion unless a force acts. Force equals mass times acceleration, meaning heavier things need more force to move. And every action creates an equal opposite reaction. Remember these to decode any motion problem.",
+      "keyPoints": [
+        "Objects stay in motion unless acted on by external forces.",
+        "Force equals mass times acceleration.",
+        "Every action produces an equal and opposite reaction."
+      ],
+      "filepath": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "duration": 32,
+      "thumbnail": null,
+      "createdAt": "2025-10-17T12:42:11.649Z"
+    },
+    {
+      "id": "v2",
+      "title": "Derivatives: Intuition + Slopes",
+      "topic": "Calculus",
+      "summary": "Derivatives measure how fast something changes—like the slope of a curve at a single point.",
+      "script": "Looped: Picture zooming in on a curve until it looks like a straight line. The derivative is the slope of that line. It captures instantaneous rate of change, helping you track velocity, growth, or any change over time.",
+      "keyPoints": [
+        "Derivatives describe instantaneous rate of change.",
+        "Zooming in on a curve reveals a tangent line with slope equal to the derivative.",
+        "Derivatives power models for velocity, growth, and optimization."
+      ],
+      "filepath": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "duration": 28,
+      "thumbnail": null,
+      "createdAt": "2025-10-17T12:42:11.649Z"
+    },
+    {
+      "id": "v3",
+      "title": "Chain Rule in 30s",
+      "topic": "Calculus",
+      "summary": "The chain rule differentiates composed functions by multiplying outside and inside derivatives.",
+      "script": "Looped: When functions nest, differentiate the outer function, keep the inner intact, then multiply by the inner derivative. Think of it as peeling layers: outside first, inside second.",
+      "keyPoints": [
+        "The chain rule differentiates composite functions.",
+        "Differentiate the outer function while holding the inner constant.",
+        "Multiply by the derivative of the inner function to finish."
+      ],
+      "filepath": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "duration": 30,
+      "thumbnail": null,
+      "createdAt": "2025-10-17T12:42:11.649Z"
+    }
+  ]
+}
